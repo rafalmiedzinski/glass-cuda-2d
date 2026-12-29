@@ -1,0 +1,38 @@
+timestamp_utc=2026-12-21T12:06:44Z
+hostname=1934e4fa14a5
+os=Ubuntu 24.04.5 LTS
+kernel=6.6.159+
+git_commit=18d6d4e
+git_dirty=0
+0
+repeats=5
+warmup=20
+skip_cpu=1
+nvcc_arch_flags=-arch=sm_75
+
+=== GPU Details ===
+name, compute_cap, memory.total [MiB], driver_version, clocks.max.memory [MHz], clocks.max.sm [MHz], power.max_limit [W], pcie.link.gen.max, pcie.link.width.max
+Tesla T4, 7.5, 15360 MiB, 580.82.07, 5001 MHz, 1590 MHz, 70.00 W, 3, 16
+
+=== NVCC Version ===
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+
+=== GCC Version ===
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+
+=== CPU Details ===
+Architecture:                            x86_64
+CPU(s):                                  2
+Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      1
+Socket(s):                               1
+L1d cache:                               32 KiB (1 instance)
+L2 cache:                                1 MiB (1 instance)
+L3 cache:                                38.5 MiB (1 instance)
+NUMA node0 CPU(s):                       0,1

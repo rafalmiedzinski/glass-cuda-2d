@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark dataset, please cite it using these metadata."
+type: software
+title: "glass-cuda-2d: Analytically Validated 2D CUDA C++ and OpenMP Thermal Solver for Laser-Heated Glass"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/rafalmiedzinski/glass-cuda-2d"
+authors:
+  - family-names: "Miedziński"
+    given-names: "Rafał"
+    orcid: "https://orcid.org/0000-0002-7526-089X"
+    email: "r.miedzinski@ujd.edu.pl"
+    affiliation: "Faculty of Science, Natural Sciences and Technology, Jan Długosz University in Częstochowa, Poland"
+  - family-names: "Fuks-Janczarek"
+    given-names: "Izabela"
+    orcid: "https://orcid.org/0000-0002-5129-6783"
+    affiliation: "Faculty of Science, Natural Sciences and Technology, Jan Długosz University in Częstochowa, Poland"
+keywords:
+  - CUDA
+  - GPU
+  - heat conduction
+  - finite-difference method
+  - laser-heated glass
+  - thermal lensing
+  - scientific computing

@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.dll
+*.lib
+*.exp
+glass2d_cpu
+glass2d_cuda
+
+# Local simulation outputs and regenerated figures
+results/*.csv
+results/*.bin
+results/*.dat
+results/*.png
+results/*.pdf
+!results/.gitkeep
+figures/*.pdf
+figures/*.png
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
