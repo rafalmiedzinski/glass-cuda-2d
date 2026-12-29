@@ -1,5 +1,8 @@
 # glass-cuda-2d
 
+[![DOI](https://zenodo.org/badge/github/1516351674.svg)](https://doi.org/10.5281/zenodo.25747780)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Open-source, analytically validated **CUDA C++** and **OpenMP C++** finite-difference solver for 2D transient heat conduction in a thin isotropic optical glass plate irradiated by a continuous-wave (CW) Gaussian laser beam, including convective and nonlinear Stefan–Boltzmann ($T^4$) surface losses.
 
 This repository accompanies our manuscript submitted to *Computer Physics Communications*:
@@ -123,9 +126,19 @@ This generates `fig1_validation.pdf` through `fig5_tuning.pdf` directly from the
 
 ## Citation
 
-If you use this code or benchmark dataset in your research, please cite:
+If you use this software or archived multi-GPU benchmark dataset in your research, please cite the Zenodo archive (`v1.0.0`) and our preceding *Z-lambda* software paper:
 
 ```bibtex
+@software{miedzinski2026glasscuda2d,
+  author    = {Rafa{\l} Miedzi{\'n}ski and Izabela Fuks-Janczarek},
+  title     = {glass-cuda-2d: Analytically Validated 2D CUDA C++ and OpenMP Thermal Solver for Laser-Heated Glass (v1.0.0)},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.0.0},
+  doi       = {10.5281/zenodo.25747780},
+  url       = {https://doi.org/10.5281/zenodo.25747780}
+}
+
 @article{MIEDZINSKI2023101535,
   title   = {Z-lambda: A terminal-based software for simulation of heat transfer during Z-scan experiments in transparent solids},
   author  = {Rafa{\l} Miedzi{\'n}ski and Izabela Fuks-Janczarek},
@@ -137,7 +150,7 @@ If you use this code or benchmark dataset in your research, please cite:
 }
 ```
 
-*(BibTeX entry for the accompanying 2D CUDA GPU study will be updated upon publication.)*
+*(BibTeX entry for the accompanying Computer Physics Communications manuscript will be added upon publication.)*
 
 ## License
 
